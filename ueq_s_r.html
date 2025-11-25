@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard UEQ-S</title>
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f6f9;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #333;
+    }
+
+    .dashboard {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .card {
+        background: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        border-left: 5px solid #f05800;
+    }
+
+    .card h2 {
+        margin: 0 0 10px 0;
+        color: #f05800;
+        font-size: 22px;
+    }
+
+    .score {
+        font-size: 34px;
+        font-weight: bold;
+        color: #111;
+    }
+
+    .label {
+        font-size: 16px;
+        color: #555;
+        margin-top: 5px;
+    }
+
+    .benchmark {
+        margin-top: 10px;
+        padding: 6px 10px;
+        display: inline-block;
+        background: #f05800;
+        color: #ffffff;
+        border-radius: 6px;
+        font-size: 14px;
+    }
+
+    .section-title {
+        font-size: 20px;
+        margin-top: 40px;
+        margin-bottom: 10px;
+        color: #333;
+        border-left: 4px solid #f05800;
+        padding-left: 10px;
+    }
+
+    .interval-box {
+        background: #fff;
+        padding: 15px;
+        margin-top: 10px;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .interval-item {
+        font-size: 16px;
+        margin: 5px 0;
+        color: #444;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Resultados UEQ-S</h1>
+
+<div class="dashboard">
+
+    <div class="card">
+        <h2>Calidad Pragmática</h2>
+        <div class="score">1.50</div>
+        <div class="label">Alta usabilidad</div>
+        <div class="benchmark">Benchmark: Above Average</div>
+    </div>
+
+    <div class="card">
+        <h2>Calidad Hedónica</h2>
+        <div class="score">2.08</div>
+        <div class="label">Experiencia atractiva y emocionante</div>
+        <div class="benchmark">Benchmark: Excellent</div>
+    </div>
+
+    <div class="card">
+        <h2>Experiencia Global</h2>
+        <div class="score">1.79</div>
+        <div class="label">Excelente experiencia total</div>
+        <div class="benchmark">Benchmark: Excellent</div>
+    </div>
+
+</div>
+
+<h2 class="section-title">Intervalos de Confianza (95%)</h2>
+
+<div class="interval-box">
+    <p style="color:#333; font-size:15px; margin-bottom:15px;">
+        El intervalo de confianza muestra el <strong>rango dentro del cual se espera que esté el valor real</strong> de la experiencia del usuario,
+        considerando las respuestas de todos los participantes. <br>
+        Un intervalo estrecho indica <strong>baja variabilidad</strong> y que la percepción es consistente entre usuarios.
+    </p>
+
+    <div class="interval-item">
+        <strong>Calidad Pragmática (PQ):</strong> 1.05 – 1.95  
+        <div style="margin-top:5px; height:10px; background:#e3e8ef; border-radius:5px; position:relative;">
+            <div style="width:70%; background:#4A90E2; height:100%; border-radius:5px;">
+            </div>
+        </div>
+        <small style="color:#666;">➡ Indica que la usabilidad se mantiene claramente positiva.</small>
+    </div>
+
+    <br>
+
+    <div class="interval-item">
+        <strong>Calidad Hedónica (HQ):</strong> 1.72 – 2.44  
+        <div style="margin-top:5px; height:10px; background:#e3e8ef; border-radius:5px; position:relative;">
+            <div style="width:85%; background:#7EC87C; height:100%; border-radius:5px;">
+            </div>
+        </div>
+        <small style="color:#666;">➡ Intervalo más alto y estrecho: los usuarios coinciden en que la experiencia emocional es muy positiva.</small>
+    </div>
+</div>
+
+</body>
+</html>
